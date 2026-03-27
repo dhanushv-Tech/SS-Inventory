@@ -1,0 +1,296 @@
+[
+    {
+        "name": "Spun 10",
+        "sku": "SPUN10",
+        "cost_price": 15,
+        "selling_price": 25,
+        "current_stock": 400
+    },
+    {
+        "name": "Spun 10 ml",
+        "sku": "SPUN10ML",
+        "cost_price": 20,
+        "selling_price": 35,
+        "current_stock": 100
+    },
+    {
+        "name": "Spun 10 pp",
+        "sku": "SPUN10PP",
+        "cost_price": 25,
+        "selling_price": 40,
+        "current_stock": 100
+    },
+    {
+        "name": "Spun 10 sl",
+        "sku": "SPUN10SL",
+        "cost_price": 25,
+        "selling_price": 45,
+        "current_stock": 50
+    },
+    {
+        "name": "Tube Ro 800 Ml",
+        "sku": "TUBE-RO-800",
+        "cost_price": 900,
+        "selling_price": 1250,
+        "current_stock": 10
+    },
+    {
+        "name": "Tube 18x0 Ml",
+        "sku": "TUBE-1800",
+        "cost_price": 1400,
+        "selling_price": 1850,
+        "current_stock": 5
+    },
+    {
+        "name": "Teflon",
+        "sku": "TEFLON",
+        "cost_price": 5,
+        "selling_price": 10,
+        "current_stock": 1000
+    },
+    {
+        "name": "Inline",
+        "sku": "INLINE",
+        "cost_price": 15,
+        "selling_price": 30,
+        "current_stock": 600
+    },
+    {
+        "name": "Inline Housing",
+        "sku": "INLINE-HOU",
+        "cost_price": 80,
+        "selling_price": 120,
+        "current_stock": 200
+    },
+    {
+        "name": "Membrane Housing",
+        "sku": "MEMB-HOU",
+        "cost_price": 70,
+        "selling_price": 110,
+        "current_stock": 200
+    },
+    {
+        "name": "Connecter PVC",
+        "sku": "CON-PVC",
+        "cost_price": 5,
+        "selling_price": 10,
+        "current_stock": 2000
+    },
+    {
+        "name": "Cooling Valve",
+        "sku": "COOL-VALVE",
+        "cost_price": 15,
+        "selling_price": 30,
+        "current_stock": 500
+    },
+    {
+        "name": "1/4 Gate Valve",
+        "sku": "GATE-14",
+        "cost_price": 25,
+        "selling_price": 50,
+        "current_stock": 800
+    },
+    {
+        "name": "High Pressure Tube",
+        "sku": "HP-TUBE",
+        "cost_price": 300,
+        "selling_price": 450,
+        "current_stock": 30
+    },
+    {
+        "name": "RO Membrane",
+        "sku": "RO-MEMB",
+        "cost_price": 450,
+        "selling_price": 650,
+        "current_stock": 20
+    },
+    {
+        "name": "100 GPD Membrane",
+        "sku": "MEMB-100",
+        "cost_price": 1100,
+        "selling_price": 1500,
+        "current_stock": 15
+    },
+    {
+        "name": "SV 24V",
+        "sku": "SV-24V",
+        "cost_price": 250,
+        "selling_price": 400,
+        "current_stock": 100
+    },
+    {
+        "name": "SMPS 24V",
+        "sku": "SMPS-24V",
+        "cost_price": 450,
+        "selling_price": 750,
+        "current_stock": 50
+    },
+    {
+        "name": "Float Switch",
+        "sku": "FLOAT-SW",
+        "cost_price": 150,
+        "selling_price": 250,
+        "current_stock": 100
+    },
+    {
+        "name": "24V Pump",
+        "sku": "PUMP-24V",
+        "cost_price": 1250,
+        "selling_price": 1850,
+        "current_stock": 20
+    },
+    {
+        "name": "10 Sed. Filter",
+        "sku": "SED-10",
+        "cost_price": 40,
+        "selling_price": 80,
+        "current_stock": 200
+    },
+    {
+        "name": "10 Carbon Filter",
+        "sku": "CARB-10",
+        "cost_price": 60,
+        "selling_price": 110,
+        "current_stock": 150
+    },
+    {
+        "name": "UV Lamp",
+        "sku": "UV-LAMP",
+        "cost_price": 350,
+        "selling_price": 550,
+        "current_stock": 30
+    },
+    {
+        "name": "ADAP coil 24V",
+        "sku": "ADAP-24V",
+        "cost_price": 180,
+        "selling_price": 280,
+        "current_stock": 50
+    },
+    {
+        "name": "ADAP coil 36V",
+        "sku": "ADAP-36V",
+        "cost_price": 220,
+        "selling_price": 350,
+        "current_stock": 40
+    },
+    {
+        "name": "coil 48V adapter",
+        "sku": "COIL-48V",
+        "cost_price": 580,
+        "selling_price": 850,
+        "current_stock": 15
+    },
+    {
+        "name": "24 v 2 a adapter",
+        "sku": "ADAP-24V-2A",
+        "cost_price": 350,
+        "selling_price": 550,
+        "current_stock": 60
+    },
+    {
+        "name": "SV B/O 24V",
+        "sku": "SV-BO-24V",
+        "cost_price": 180,
+        "selling_price": 280,
+        "current_stock": 100
+    },
+    {
+        "name": "SV B/O 36V",
+        "sku": "SV-BO-36V",
+        "cost_price": 220,
+        "selling_price": 350,
+        "current_stock": 80
+    },
+    {
+        "name": "Floor stand",
+        "sku": "FLOOR-STAND",
+        "cost_price": 750,
+        "selling_price": 1200,
+        "current_stock": 20
+    },
+    {
+        "name": "dolphin TAP",
+        "sku": "DOLPHIN-TAP",
+        "cost_price": 85,
+        "selling_price": 150,
+        "current_stock": 100
+    },
+    {
+        "name": "Heavy TAP press type",
+        "sku": "TAP-HEAVY",
+        "cost_price": 120,
+        "selling_price": 200,
+        "current_stock": 50
+    },
+    {
+        "name": "Pure kem-silica qty",
+        "sku": "KEM-SILICA",
+        "cost_price": 1200,
+        "selling_price": 1800,
+        "current_stock": 20
+    },
+    {
+        "name": "E chen pump",
+        "sku": "ECHEN-PUMP",
+        "cost_price": 1100,
+        "selling_price": 1650,
+        "current_stock": 30
+    },
+    {
+        "name": "75G phil pump",
+        "sku": "PUMP-75G",
+        "cost_price": 950,
+        "selling_price": 1450,
+        "current_stock": 25
+    },
+    {
+        "name": "22'' Thread Jumbo",
+        "sku": "JUMBO-THREAD",
+        "cost_price": 1800,
+        "selling_price": 2500,
+        "current_stock": 10
+    },
+    {
+        "name": "CTG Carton T",
+        "sku": "CTG-T",
+        "cost_price": 450,
+        "selling_price": 750,
+        "current_stock": 100
+    },
+    {
+        "name": "20'' Jumbo Spun",
+        "sku": "SPUN-20-JUMBO",
+        "cost_price": 180,
+        "selling_price": 300,
+        "current_stock": 200
+    },
+    {
+        "name": "Mineral cartridge W",
+        "sku": "MIN-CART-W",
+        "cost_price": 150,
+        "selling_price": 250,
+        "current_stock": 150
+    },
+    {
+        "name": "Copper cartridge 8''",
+        "sku": "COP-CART-8",
+        "cost_price": 280,
+        "selling_price": 450,
+        "current_stock": 80
+    },
+    {
+        "name": "UF Stage 4",
+        "sku": "UF-STAGE-4",
+        "cost_price": 180,
+        "selling_price": 300,
+        "current_stock": 50
+    },
+    {
+        "name": "20'' Bag Filter Net",
+        "sku": "BAG-FILTER",
+        "cost_price": 1450,
+        "selling_price": 2200,
+        "current_stock": 10
+    }
+]

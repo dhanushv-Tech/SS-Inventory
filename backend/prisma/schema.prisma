@@ -1,0 +1,41 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Product {
+  id            Int          @id @default(autoincrement())
+  name          String
+  sku           String       @unique
+  description   String?
+  cost_price    Float
+  selling_price Float
+  current_stock Int          @default(0)
+  createdAt     DateTime     @default(now())
+  updatedAt     DateTime     @updatedAt
+  stockEntries  StockEntry[]
+  sales         Sale[]
+}
+
+model StockEntry {
+  id             Int      @id @default(autoincrement())
+  product        Product  @relation(fields: [productId], references: [id])
+  productId      Int
+  quantity       Int
+  purchase_price Float?
+  type           String   @default("PURCHASE") // PURCHASE, ADJUSTMENT
+  date           DateTime @default(now())
+}
+
+model Sale {
+  id            Int      @id @default(autoincrement())
+  product       Product  @relation(fields: [productId], references: [id])
+  productId     Int
+  quantity      Int
+  selling_price Float
+  date          DateTime @default(now())
+}
